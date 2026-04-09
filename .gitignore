@@ -1,9 +1,12 @@
-node_modules/
 .env
 .env.local
-__pycache__/
-*.pyc
 .venv/
 venv/
-.DS_Store
-.vercel/
+__pycache__/
+*.pyc
+.pytest_cache/
+node_modules/
+.next/
+out/
+dist/
+
